@@ -3,7 +3,9 @@ name = "netops-tools"
 version = "0.1.0"
 description = "Network operations tooling for lab and infrastructure automation"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "python-dotenv>=1.2.2",
+]
 
 [build-system]
 requires = ["hatchling"]
